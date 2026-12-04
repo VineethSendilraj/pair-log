@@ -30,3 +30,4 @@ Notes from pair sessions.
 - Session 27
 - Session 28
 - Session 29
+- Session 30
