@@ -42,3 +42,4 @@ Notes from pair sessions.
 - Session 39
 - Session 40
 - Session 41
+- Session 42
