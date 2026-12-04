@@ -26,3 +26,4 @@ Notes from pair sessions.
 - Session 23
 - Session 24
 - Session 25
+- Session 26
