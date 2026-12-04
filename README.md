@@ -47,3 +47,4 @@ Notes from pair sessions.
 - Session 44
 - Session 45
 - Session 46
+- Session 47
