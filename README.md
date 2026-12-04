@@ -39,3 +39,4 @@ Notes from pair sessions.
 - Session 36
 - Session 37
 - Session 38
+- Session 39
