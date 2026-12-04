@@ -34,3 +34,4 @@ Notes from pair sessions.
 - Session 31
 - Session 32
 - Session 33
+- Session 34
