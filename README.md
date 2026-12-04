@@ -48,3 +48,4 @@ Notes from pair sessions.
 - Session 45
 - Session 46
 - Session 47
+- Session 48
